@@ -1,0 +1,1 @@
+import{Rn as e}from"./formations.T1Yw9d0q.js";var t=document.querySelector(`[data-rooms]`),n=t.querySelector(`[data-count]`);t.querySelector(`[data-clean]`).addEventListener(`click`,()=>{e.cleaned=e.cleaned>=72?0:e.cleaned+1,n.textContent=String(e.cleaned)});
